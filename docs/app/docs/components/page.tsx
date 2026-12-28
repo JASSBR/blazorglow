@@ -27,7 +27,7 @@ export default function ComponentsPage() {
   return (
     <div>
       <h1 className="text-4xl font-bold mb-4">Components</h1>
-      <p className="text-text-muted text-lg mb-10">20+ animated components for Blazor. Copy the source or install via NuGet.</p>
+      <p className="text-text-muted text-lg mb-10">10 animated components for Blazor, 10 more planned. Copy the source or reference the project.</p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {components.map((comp) => (

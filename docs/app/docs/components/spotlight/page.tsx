@@ -15,10 +15,10 @@ export default function SpotlightPage() {
         { name: "Color", type: "string", default: '"#6366f1"', desc: "Color of the spotlight radial gradient." },
         { name: "Opacity", type: "double", default: "0.15", desc: "Maximum opacity of the spotlight effect." },
       ]}
-      usage={`<Spotlight Color="#6366f1" ProximityRadius="200">
+      usage={`<SpotlightEffect Color="#6366f1" ProximityRadius="200">
   <h1 class="text-4xl font-bold">Hover me</h1>
   <p>The spotlight follows your cursor.</p>
-</Spotlight>`}
+</SpotlightEffect>`}
       razorCode={`@namespace BlazorGlow.Components
 
 <div class="spotlight-root @Class"

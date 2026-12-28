@@ -31,7 +31,7 @@ export default function FooterBlockPage() {
 
       <section className="mb-10">
         <h2 className="text-2xl font-semibold mb-4">Installation</h2>
-        <CopyBlock code="dotnet add package BlazorGlow" prefix="$" />
+        <CopyBlock code="git clone https://github.com/JASSBR/blazorglow && dotnet add reference blazorglow/src/BlazorGlow/BlazorGlow.csproj" prefix="$" />
       </section>
 
       <section className="mb-10">
@@ -60,13 +60,13 @@ export default function FooterBlockPage() {
         </div>
         <div>
             <h4 class="font-semibold mb-3">Newsletter</h4>
-            <Spotlight Class="rounded-lg">
+            <SpotlightEffect Class="rounded-lg">
                 <div class="flex gap-2">
                     <input type="email" placeholder="you@example.com"
                            class="flex-1 px-3 py-2 rounded-lg bg-gray-900 border border-gray-700 text-sm" />
                     <ShimmerButton Text="Join" Class="px-4 py-2" />
                 </div>
-            </Spotlight>
+            </SpotlightEffect>
         </div>
     </div>
 </footer>`} />

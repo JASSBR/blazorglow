@@ -113,9 +113,9 @@ export default function Home() {
             transition={{ duration: 0.6, delay: 0.5 }}
           >
             <span className="text-text-muted">$</span>
-            <span>dotnet add package BlazorGlow</span>
+            <span>git clone https://github.com/JASSBR/blazorglow</span>
             <button
-              onClick={() => navigator.clipboard.writeText("dotnet add package BlazorGlow")}
+              onClick={() => navigator.clipboard.writeText("git clone https://github.com/JASSBR/blazorglow")}
               className="text-text-muted hover:text-text transition-colors ml-2"
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
@@ -129,7 +129,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-5xl font-bold mb-4">
-              <span className="gradient-text">20+ Components</span>
+              <span className="gradient-text">10 Components</span>
             </h2>
             <p className="text-text-muted text-lg">Copy, paste, ship. Every component works with Blazor Server and WASM.</p>
           </div>
@@ -234,11 +234,11 @@ export default function Home() {
             Stop building ugly Blazor apps
           </h2>
           <p className="text-text-muted text-lg mb-10">
-            One NuGet package. 20+ components. Beautiful by default.
+            10 components, open source. Beautiful by default.
           </p>
           <div className="inline-flex items-center gap-3 px-6 py-3 rounded-xl bg-bg-card border border-border font-mono text-sm mb-8">
             <span className="text-text-muted">$</span>
-            <span>dotnet add package BlazorGlow</span>
+            <span>git clone https://github.com/JASSBR/blazorglow</span>
           </div>
           <div className="flex items-center justify-center gap-4">
             <Link href="/docs/getting-started" className="px-8 py-3 rounded-xl bg-primary text-white font-medium hover:bg-primary/90 transition-colors">

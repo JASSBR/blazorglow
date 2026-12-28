@@ -1,5 +1,3 @@
-import { CopyBlock } from "@/components/CopyBlock";
-
 export default function SparklesPage() {
   return (
     <div className="max-w-3xl">
@@ -12,10 +10,6 @@ export default function SparklesPage() {
       <div className="rounded-2xl border border-border border-dashed h-48 flex items-center justify-center mb-10">
         <span className="text-text-muted text-sm">Preview coming in v0.2.0</span>
       </div>
-      <section className="mb-10">
-        <h2 className="text-2xl font-semibold mb-4">Installation</h2>
-        <CopyBlock code="dotnet add package BlazorGlow" prefix="$" />
-      </section>
     </div>
   );
 }

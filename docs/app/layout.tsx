@@ -27,9 +27,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Link href="/docs/blocks" className="hover:text-text transition-colors">Blocks</Link>
               <Link href="/docs/templates" className="hover:text-text transition-colors">Templates</Link>
               <a href="https://github.com/JASSBR/blazorglow" target="_blank" rel="noopener" className="hover:text-text transition-colors">GitHub</a>
-              <a href="https://www.nuget.org/packages/BlazorGlow" target="_blank" rel="noopener" className="px-4 py-2 rounded-lg bg-primary text-white text-sm font-medium hover:bg-primary/90 transition-colors">
+              <Link href="/docs/getting-started" className="px-4 py-2 rounded-lg bg-primary text-white text-sm font-medium hover:bg-primary/90 transition-colors">
                 Get Started
-              </a>
+              </Link>
             </div>
           </div>
         </nav>

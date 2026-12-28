@@ -2,8 +2,9 @@
 
 Beautiful animated UI components for Blazor. The **Aceternity UI** equivalent for .NET.
 
-![BlazorGlow](https://img.shields.io/nuget/v/BlazorGlow?style=flat-square)
 ![License](https://img.shields.io/github/license/JASSBR/blazorglow?style=flat-square)
+
+**[Documentation](https://blazorglow.vercel.app)**. Its previews are React versions of the effects; the Blazor code is in `src/`.
 
 ## Why BlazorGlow?
 
@@ -13,7 +14,7 @@ The Blazor ecosystem lacks modern, animated UI components. MudBlazor and Radzen 
 
 | Component | Type | Description |
 |-----------|------|-------------|
-| `<Spotlight>` | Effect | Cursor-following spotlight glow |
+| `<SpotlightEffect>` | Effect | Cursor-following spotlight glow |
 | `<MovingBorder>` | Effect | Animated rotating border gradient |
 | `<Card3D>` | Card | 3D perspective tilt on hover |
 | `<TextGenerateEffect>` | Text | Words fade in sequentially |
@@ -26,8 +27,11 @@ The Blazor ecosystem lacks modern, animated UI components. MudBlazor and Radzen 
 
 ## Installation
 
+The package is not on NuGet yet. Reference the project from your Blazor app:
+
 ```bash
-dotnet add package BlazorGlow
+git clone https://github.com/JASSBR/blazorglow
+dotnet add reference blazorglow/src/BlazorGlow/BlazorGlow.csproj
 ```
 
 ## Setup
@@ -67,9 +71,9 @@ builder.Services.AddBlazorGlow();
     </div>
 </Card3D>
 
-<Spotlight ProximityRadius="300" Color="#6366f1">
+<SpotlightEffect ProximityRadius="300" Color="#6366f1">
     <h1>Beautiful glow follows your cursor</h1>
-</Spotlight>
+</SpotlightEffect>
 
 <FlipWords Words="@(new[] { "Beautiful", "Modern", "Animated" })" Interval="3" />
 

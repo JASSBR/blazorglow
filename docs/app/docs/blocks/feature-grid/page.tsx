@@ -31,7 +31,7 @@ export default function FeatureGridBlockPage() {
 
       <section className="mb-10">
         <h2 className="text-2xl font-semibold mb-4">Installation</h2>
-        <CopyBlock code="dotnet add package BlazorGlow" prefix="$" />
+        <CopyBlock code="git clone https://github.com/JASSBR/blazorglow && dotnet add reference blazorglow/src/BlazorGlow/BlazorGlow.csproj" prefix="$" />
       </section>
 
       <section className="mb-10">

@@ -31,7 +31,7 @@ export default function NavbarBlockPage() {
 
       <section className="mb-10">
         <h2 className="text-2xl font-semibold mb-4">Installation</h2>
-        <CopyBlock code="dotnet add package BlazorGlow" prefix="$" />
+        <CopyBlock code="git clone https://github.com/JASSBR/blazorglow && dotnet add reference blazorglow/src/BlazorGlow/BlazorGlow.csproj" prefix="$" />
       </section>
 
       <section className="mb-10">
@@ -42,12 +42,12 @@ export default function NavbarBlockPage() {
         <div class="hidden md:flex items-center gap-1">
             @foreach (var link in NavLinks)
             {
-                <Spotlight Class="rounded-lg px-4 py-2">
+                <SpotlightEffect Class="rounded-lg px-4 py-2">
                     <a href="@link.Href"
                        class="text-sm @(link.IsActive ? "text-white" : "text-gray-400 hover:text-white") transition">
                         @link.Label
                     </a>
-                </Spotlight>
+                </SpotlightEffect>
             }
         </div>
         <MovingBorder BorderRadius="0.5rem" Duration="2000">

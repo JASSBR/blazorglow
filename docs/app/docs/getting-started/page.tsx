@@ -10,8 +10,8 @@ export default function GettingStarted() {
 
       <div className="space-y-12">
         <section>
-          <h2 className="text-2xl font-semibold mb-4">1. Install the package</h2>
-          <CopyBlock code="dotnet add package BlazorGlow" prefix="$" />
+          <h2 className="text-2xl font-semibold mb-4">1. Reference the project</h2>
+          <CopyBlock code="git clone https://github.com/JASSBR/blazorglow && dotnet add reference blazorglow/src/BlazorGlow/BlazorGlow.csproj" prefix="$" />
         </section>
 
         <section>
